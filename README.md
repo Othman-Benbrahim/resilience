@@ -45,15 +45,13 @@ qu'une transposition méthodologique au format skill.
 
 ## Idée directrice
 
-La résilience n'est ni l'absence de souffrance, ni l'invulnérabilité, ni un retour
-à l'état d'avant, ni une obligation morale. C'est la possibilité — fragile, jamais
-garantie — de **reprendre un développement** et de construire une **nouvelle
-trajectoire** après une effraction traumatique, grâce à l'interaction du vivant,
-des liens, du sens, de la mémoire et de la créativité.
+La résilience est la possibilité — fragile, jamais garantie — de **reprendre un
+développement** et de construire une **nouvelle trajectoire** après une effraction
+traumatique.
 
-Trois conditions s'articulent toujours (Cyrulnik) : un **socle vivant** (le corps,
-le cerveau, sa plasticité), un **soutien affectif** (des liens, des tuteurs de
-résilience), et du **sens** (donné à la blessure par le récit, la culture, l'art).
+Pour la définition complète, ce que la résilience n'est pas, les trois conditions
+de Cyrulnik et le tripode des ressources, voir
+[`references/notions-transversales.md`](references/notions-transversales.md).
 
 ---
 
@@ -71,7 +69,8 @@ fichier de `references/` porte un domaine autonome, chargé au bon moment.
 | [`references/ressources-et-tuteurs.md`](references/ressources-et-tuteurs.md) | Le tripode des ressources, l'attachement, les tuteurs de résilience, les bases de Gilligan |
 | [`references/recit-sens-creativite.md`](references/recit-sens-creativite.md) | Mise en sens, récit de vie, art, culture, sublimation — et leurs limites |
 | [`references/formes-et-contextes.md`](references/formes-et-contextes.md) | Domaines de résilience, âges de la vie, famille, communauté, école |
-| [`references/ethique-securite-limites.md`](references/ethique-securite-limites.md) | Souffrance masquée, prix à payer, sécurité, contre-indications, checklist éthique |
+| [`references/notions-transversales.md`](references/notions-transversales.md) | Définitions partagées, tripode, relativité des facteurs, souffrance masquée, sécurité |
+| [`references/ethique-securite-limites.md`](references/ethique-securite-limites.md) | Injonction à la résilience, prix à payer, checklist éthique |
 
 ---
 

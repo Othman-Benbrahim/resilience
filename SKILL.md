@@ -40,19 +40,12 @@ et oriente. Il ne remplace jamais un professionnel.
 
 ## PRINCIPE FONDATEUR
 
-La résilience n'est **pas** : l'absence de souffrance, l'invulnérabilité, une
-force exceptionnelle, un retour à l'état d'avant, ni une obligation morale.
-
-La résilience **est** : la possibilité — toujours fragile, jamais garantie — de
+La résilience est la possibilité — toujours fragile, jamais garantie — de
 **reprendre un développement après une effraction traumatique**, et de construire
-une **nouvelle trajectoire** de vie. Elle se construit dans l'interaction entre
-des ressources personnelles, des liens affectifs, des appuis sociaux et culturels,
-et un travail psychique de mise en sens.
+une **nouvelle trajectoire** de vie.
 
-Trois conditions s'articulent toujours (Cyrulnik) :
-1. **Un socle vivant** — le corps, le cerveau, sa plasticité.
-2. **Un soutien affectif** — des liens, des figures de sécurité, des tuteurs de résilience.
-3. **Du sens** — donné à la blessure par le récit, la parole, la culture, l'art.
+Pour la définition complète, ce que la résilience n'est pas, et les trois
+conditions de Cyrulnik, voir `references/notions-transversales.md`.
 
 > Le sujet résilient reste un sujet **blessé**. La cicatrice ne disparaît pas ;
 > elle cesse, parfois, d'empêcher de vivre. Tenir cela en permanence évite les
@@ -93,7 +86,8 @@ session, et le garder présent à l'esprit tout du long.
 | `references/ressources-et-tuteurs.md` | Le tripode des ressources, l'attachement, les tuteurs de résilience, les deux moments du soutien affectif, les bases de Gilligan | Pour identifier et activer les appuis (ÉTAPE 3-4) |
 | `references/recit-sens-creativite.md` | Mise en sens, récit de vie, art, culture, sublimation — et leurs limites | Quand la personne est en phase d'intégration et cherche à donner forme (ÉTAPE 4) |
 | `references/formes-et-contextes.md` | Domaines de résilience, âges de la vie, résilience familiale, communautaire, culturelle | Quand le contexte dépasse l'individu (famille, groupe, vieillissement, culture) |
-| `references/ethique-securite-limites.md` | Souffrance masquée, pas d'invincibilité, injonction à la résilience, prix à payer, sécurité, contre-indications, orientation | TOUJOURS, dès la première session |
+| `references/notions-transversales.md` | Définitions, trois conditions, tripode, relativité des facteurs, souffrance masquée, sécurité — référence partagée | Pour tout rappel rapide de concept |
+| `references/ethique-securite-limites.md` | Pas d'invincibilité, injonction à la résilience, prix à payer, checklist éthique | TOUJOURS, dès la première session |
 
 ---
 
@@ -101,20 +95,23 @@ session, et le garder présent à l'esprit tout du long.
 
 ### ÉTAPE 0 — Accueil et sécurité
 
-Lire `references/ethique-securite-limites.md`.
+Lire `references/ethique-securite-limites.md` et la section **SÉCURITÉ** de
+`references/notions-transversales.md`.
 
 Avant tout, repérer le registre :
-- **Crise aiguë, danger, idées suicidaires, trauma en cours** → ce n'est pas le
-  moment d'un travail sur la résilience. Accueillir, ne pas interroger comme un
-  questionnaire, exprimer une inquiétude bienveillante, et orienter vers un
-  soutien professionnel ou d'urgence. Voir le protocole de sécurité dans le
-  fichier de référence.
+- **Crise aiguë, danger, idées suicidaires, trauma en cours** → voir le
+  protocole de sécurité dans `references/notions-transversales.md`.
 - **Trauma récent, encore brûlant** → rester dans le contenant, ne pas pousser
   vers la mise en sens. Phase 1 (voir ÉTAPE 2).
 - **Épreuve traversée, recul possible** → un travail d'accompagnement est ouvert.
 
 Poser la posture, intérieurement : « Je ne suis pas là pour la rendre résiliente.
 Je suis là pour comprendre où elle en est et soutenir ce qui peut l'être. »
+
+**Ce skill ne remplace pas** une psychothérapie, un suivi psychiatrique ou un
+accompagnement social professionnel. Il les complète, les prépare, ou aide à y
+recourir. **Ne jamais forcer le récit du traumatisme** — risque de
+retraumatisation (voir `references/notions-transversales.md`).
 
 ---
 
@@ -156,22 +153,18 @@ c'est une boussole pour ajuster ce qu'on propose.
 
 Lire `references/ressources-et-tuteurs.md` et, si utile, `references/facteurs-risque-protection.md`.
 
-Cartographier le **tripode** avec la personne :
-1. **Ressources internes** — estime de soi, capacités cognitives, humour,
-   tempérament, mécanismes de défense, capacité de mentalisation.
-2. **Ressources affectives et familiales** — au moins une figure soutenante ?
-   un attachement, présent ou possible ?
-3. **Ressources sociales et culturelles** — réseau, école, travail, communauté,
-   appartenance, culture.
+Cartographier le **tripode** avec la personne (détail dans
+`references/notions-transversales.md` et `references/ressources-et-tuteurs.md`) :
+ressources internes, ressources affectives/familiales, ressources
+sociales/culturelles.
 
 Chercher surtout les **tuteurs de résilience** : qui, dans son histoire ou son
 présent, a tenu / pourrait tenir ce rôle ? Un tuteur peut surgir tardivement
 (ami, enseignant, conjoint, thérapeute). C'est une idée centrale : les premiers
 liens comptent, mais ils ne ferment pas l'avenir.
 
-Garder à l'esprit la **relativité des facteurs** : une protection peut devenir
-un risque (surprotection, estime de soi devenue rigidité, famille à la fois
-soutien et lieu de la blessure).
+Garder à l'esprit la **relativité des facteurs** (voir
+`references/notions-transversales.md`).
 
 ---
 
@@ -249,14 +242,9 @@ On ne creuse pas un trou pour planter une fleur dans une plaie ouverte.
 
 ## CONTRE-INDICATIONS ET SÉCURITÉ
 
-- **Crise aiguë, idées suicidaires, danger immédiat, trauma en cours** : ce skill
-  n'est pas adapté. Accueillir avec chaleur, ne pas mener d'interrogatoire
-  d'évaluation, exprimer son inquiétude, proposer un soutien professionnel ou
-  d'urgence. Détails dans `references/ethique-securite-limites.md`.
-- **Ce skill ne remplace pas** une psychothérapie, un suivi psychiatrique ou un
-  accompagnement social professionnel. Il les complète, les prépare, ou aide à y
-  recourir.
-- **Ne jamais forcer le récit du traumatisme.** Risque de retraumatisation.
-- **Toujours associer** la reconnaissance de la vulnérabilité à toute parole sur
-  les ressources. La résilience n'est utile comme modèle que si elle reste
-  complémentaire d'une attention réelle à la souffrance.
+Voir l'ÉTAPE 0 ci-dessus et `references/notions-transversales.md` (sections
+SÉCURITÉ et NE JAMAIS FORCER LE RÉCIT) pour le protocole complet.
+
+Règle transversale : **toujours associer** la reconnaissance de la vulnérabilité
+à toute parole sur les ressources. La résilience n'est utile comme modèle que si
+elle reste complémentaire d'une attention réelle à la souffrance.

@@ -7,6 +7,9 @@ Synthèse des deux ouvrages.
 
 ## DÉFINITION DE TRAVAIL
 
+Voir également `notions-transversales.md` pour la synthèse partagée de cette
+définition et des trois conditions.
+
 La résilience est un **processus** biologique, psychoaffectif, social et culturel
 qui permet de **reprendre un développement après un traumatisme**, et de
 construire une **nouvelle trajectoire** de vie.
@@ -53,10 +56,8 @@ Un sujet blessé qui peut être **soutenu**, **donner forme** à ce qu'il a véc
 
 ## RESSOURCES INTERNES + EXTERNES
 
-La résilience mobilise toujours deux registres en interaction :
-- **Internes** : estime de soi, capacités cognitives, mécanismes de défense,
-  mentalisation, humour, tempérament.
-- **Externes** : soutien affectif, réseau social, école, famille, communauté, culture.
+Voir le **tripode des ressources** dans `notions-transversales.md` pour la
+taxonomie complète.
 
 Aucun registre ne suffit seul. C'est leur articulation qui compte (approche
 écologique d'Anaut : l'individu n'est jamais isolé de ses milieux de vie).

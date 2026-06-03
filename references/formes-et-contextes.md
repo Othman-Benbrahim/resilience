@@ -21,7 +21,7 @@ peut être bien inséré socialement tout en souffrant intérieurement.
 Conséquence pour l'accompagnement : ne pas conclure à la résilience d'ensemble
 parce qu'un domaine va bien. Demander domaine par domaine. Et rappel crucial :
 **l'adaptation visible ne prouve pas le bien-être psychique** (voir
-`ethique-securite-limites.md`, souffrance masquée).
+`notions-transversales.md`, section SOUFFRANCE MASQUÉE).
 
 ---
 
@@ -31,9 +31,9 @@ L'insertion sociale est souvent vue comme un signe de résilience : des personne
 ayant connu la rue, la maltraitance, l'abandon ou la guerre parviennent à construire
 une vie socialement stable.
 
-Mais l'insertion peut **masquer** une souffrance profonde. On peut être socialement
-adapté et psychiquement blessé. La réussite sociale ne se confond pas avec une
-guérison complète.
+Mais l'insertion peut **masquer** une souffrance profonde (voir
+`notions-transversales.md`, section SOUFFRANCE MASQUÉE). La réussite sociale ne
+se confond pas avec une guérison complète.
 
 ---
 

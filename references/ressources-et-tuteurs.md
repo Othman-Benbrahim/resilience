@@ -8,17 +8,11 @@ s'appuyer.
 
 ## LE TRIPODE DES RESSOURCES (Anaut, C&J)
 
-La résilience repose sur trois pieds qui se soutiennent mutuellement :
+Voir `notions-transversales.md` (section TRIPODE DES RESSOURCES) pour la
+définition canonique partagée par tous les fichiers du skill.
 
-1. **Ressources internes du sujet** — estime de soi, capacités cognitives,
-   tempérament, humour, mécanismes de défense, capacité de mentalisation.
-2. **Ressources familiales et psychoaffectives** — attachements, figures de
-   sécurité, chaleur, cohésion, communication.
-3. **Ressources sociales et communautaires** — réseau, école, travail, institutions,
-   communauté, culture, appartenance.
-
-Aucun pied ne porte seul. En cartographier l'état permet de voir où la personne a
-des appuis — et où il faudrait en construire.
+En cartographier l'état permet de voir où la personne a des appuis — et où il
+faudrait en construire.
 
 ---
 

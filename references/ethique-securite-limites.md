@@ -111,13 +111,9 @@ processus, pas un acquis.
 
 ## 7. RELATIVITÉ DES FACTEURS DE PROTECTION
 
-Un facteur protecteur peut devenir un facteur de risque selon son intensité ou
-son contexte :
-- Une protection familiale soutient — mais une surprotection empêche l'autonomie.
-- L'estime de soi est nécessaire — mais excessive, elle devient arrogance ou rigidité.
-- Le réseau familial peut protéger — ou être le lieu même de la maltraitance.
-
-Pas de recette toute faite. Chaque situation s'analyse dans sa complexité.
+Voir `notions-transversales.md` (section RELATIVITÉ DES FACTEURS) pour la règle
+d'or et le tableau détaillé, et `facteurs-risque-protection.md` pour les
+taxonomies complètes.
 
 ---
 
