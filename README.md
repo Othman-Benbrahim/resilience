@@ -136,3 +136,5 @@ Distribué sous licence **GNU General Public License v3.0**. Voir [`LICENSE`](LI
 
 Le contenu conceptuel s'appuie sur les travaux de Marie Anaut et de Boris Cyrulnik
 & Gérard Jorland, à qui revient le crédit intellectuel.
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Othman-Benbrahim/resilience)
